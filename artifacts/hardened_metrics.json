@@ -1,0 +1,96 @@
+{
+  "split_info": {
+    "real_train_rows": 1764558,
+    "synth_aug_rows": 105104,
+    "synth_unseen_test_rows": 105104,
+    "real_test_rows": 378120
+  },
+  "hardened": {
+    "real_test": {
+      "count": 378120,
+      "accuracy": 0.9821908388871258,
+      "precision": 0.9581081297813988,
+      "recall": 0.9354535632075915,
+      "f1": 0.9466453269102779,
+      "fpr": 0.00831161557823324,
+      "fnr": 0.06454643679240851,
+      "detected_attacks": 59739,
+      "missed_attacks": 4122,
+      "confusion_matrix": [
+        [
+          311647,
+          2612
+        ],
+        [
+          4122,
+          59739
+        ]
+      ]
+    },
+    "unseen_synthetic": {
+      "count": 105104,
+      "accuracy": 0.9996860252702086,
+      "precision": 1.0,
+      "recall": 0.9996860252702086,
+      "f1": 0.999842987986202,
+      "fpr": null,
+      "fnr": 0.0003139747297914447,
+      "detected_attacks": 105071,
+      "missed_attacks": 33,
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          33,
+          105071
+        ]
+      ]
+    }
+  },
+  "baseline": {
+    "real_test": {
+      "count": 378120,
+      "accuracy": 0.9744551994075955,
+      "precision": 0.8747061914111108,
+      "recall": 0.9906515713815944,
+      "f1": 0.9290754624156491,
+      "fpr": 0.028836087431068004,
+      "fnr": 0.0093484286184056,
+      "detected_attacks": 63264,
+      "missed_attacks": 597,
+      "confusion_matrix": [
+        [
+          305197,
+          9062
+        ],
+        [
+          597,
+          63264
+        ]
+      ]
+    },
+    "unseen_synthetic": {
+      "count": 105104,
+      "accuracy": 0.9573660374486224,
+      "precision": 1.0,
+      "recall": 0.9573660374486224,
+      "f1": 0.9782187073160061,
+      "fpr": null,
+      "fnr": 0.042633962551377684,
+      "detected_attacks": 100623,
+      "missed_attacks": 4481,
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          4481,
+          100623
+        ]
+      ]
+    }
+  }
+}
