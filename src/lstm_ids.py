@@ -32,7 +32,7 @@ def predict(model, X_np, device, batch_size=2048):
     return np.concatenate(probs)
 
 
-def main(epochs=5, batch_size=1024, lr=1e-3):
+def main(epochs=10, batch_size=1024, lr=1e-3):
     device = torch.device("mps" if torch.backends.mps.is_available() else ("cuda" if torch.cuda.is_available() else "cpu"))
     X_train = np.load(os.path.join(DATA_DIR, "X_train.npy"))
     y_train = np.load(os.path.join(DATA_DIR, "y_train.npy"))
