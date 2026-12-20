@@ -1,9 +1,26 @@
+# Virtual environments
 .venv/
-data/raw/
-data/processed/*.npy
-data/processed/*.pkl
-artifacts/*.pt
-artifacts/*.npy
+venv/
+env/
+
+# Python cache & bytecode
 __pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# OS & IDE files
 .DS_Store
 .vscode/
+.idea/
+
+# Raw CICIDS2017 CSVs (too large for Git; download locally to re-run preprocessing)
+data/raw/
+
+# Regenerable intermediate/evaluation arrays (keep LFS splits, validated attacks & model weights)
+data/processed/synthetic_attacks.npy
+artifacts/*.npy
+
+# Local environment secrets
+.env

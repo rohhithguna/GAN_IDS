@@ -1,0 +1,9 @@
+# Core ML & Deep Learning
+torch==2.16.0
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+
+# Visualization & Interactive Dashboard
+matplotlib==3.11.2
+streamlit==1.68.0

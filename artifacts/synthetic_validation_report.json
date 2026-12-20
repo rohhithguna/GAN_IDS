@@ -1,9 +1,9 @@
 {
   "generated": 298019,
   "finite_passed": 298019,
-  "avg_features_in_range_pct": 89.71,
-  "accepted": 200080,
-  "rejected": 97939,
-  "mean_abs_diff": 0.18812353909015656,
-  "std_abs_diff": 0.2907162308692932
+  "avg_features_in_range_pct": 89.89,
+  "accepted": 210208,
+  "rejected": 87811,
+  "mean_abs_diff": 0.14841601252555847,
+  "std_abs_diff": 0.26688268780708313
 }
