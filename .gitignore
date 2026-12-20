@@ -6,3 +6,4 @@ artifacts/*.pt
 artifacts/*.npy
 __pycache__/
 .DS_Store
+.vscode/
