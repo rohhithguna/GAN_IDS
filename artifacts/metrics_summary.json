@@ -1,0 +1,44 @@
+{
+  "real_test": {
+    "count": 378120,
+    "accuracy": 0.980950491907331,
+    "precision": 0.9351211869873745,
+    "recall": 0.9533518109644384,
+    "f1": 0.9441485031054456,
+    "fpr": 0.013441142497112254,
+    "fnr": 0.04664818903556161,
+    "missed_attacks": 2979,
+    "detected_attacks": 60882,
+    "confusion_matrix": [
+      [
+        310035,
+        4224
+      ],
+      [
+        2979,
+        60882
+      ]
+    ]
+  },
+  "synthetic_attacks": {
+    "count": 210208,
+    "accuracy": 0.9032053965595981,
+    "precision": 1.0,
+    "recall": 0.9032053965595981,
+    "f1": 0.949141273130385,
+    "fpr": null,
+    "fnr": 0.09679460344040189,
+    "missed_attacks": 20347,
+    "detected_attacks": 189861,
+    "confusion_matrix": [
+      [
+        0,
+        0
+      ],
+      [
+        20347,
+        189861
+      ]
+    ]
+  }
+}

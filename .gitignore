@@ -1,0 +1,8 @@
+.venv/
+data/raw/
+data/processed/*.npy
+data/processed/*.pkl
+artifacts/*.pt
+artifacts/*.npy
+__pycache__/
+.DS_Store
